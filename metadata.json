@@ -1,0 +1,6 @@
+{
+  "name": "Data Centre M&E Toolkit 2026",
+  "description": "Kalkulator kejuruteraan Mechanical & Electrical (M&E) interaktif bagi perancangan kapasiti penyejukan, genset ISO 8528, autonomi bahan api, dan kecekapan tenaga PUE Pusat Data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
